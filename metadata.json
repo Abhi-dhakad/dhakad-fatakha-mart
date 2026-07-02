@@ -1,0 +1,6 @@
+{
+  "name": "Dhakad Patakha Mart",
+  "description": "Premium Wedding Entry, Sparkular, Cold Pyro, and Luxury Fireworks Event Special Effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
